@@ -30,7 +30,7 @@ lights can follow along, Windows dark mode can switch at sunset, and you can con
 - ⌨️ **Shortcuts everywhere.** Keys, scroll wheel, wheel tilt and mouse side buttons (Logitech Options and G Hub buttons work too).
 - 💡 **Philips Hue.** Your lights warm up with your screen.
 - 🌗 **Windows dark mode.** Switches at sunset, at bedtime or at set times.
-- 🤖 **AI control.** "Make my screen warmer for an hour" from Claude Desktop, Claude Code or ChatGPT ([setup](#ai-connector-claude-and-chatgpt)).
+- 🤖 **AI control.** "Make my screen warmer for an hour" from Claude Desktop, Claude Code or ChatGPT ([setup](#ai-control-claude-and-chatgpt-experimental)).
 - 🔄 **Updates itself**, and keeps your settings, with export and import for backups.
 
 ## Download and install
@@ -50,6 +50,12 @@ You don't need to come back here. GoldL.it checks for new versions twice a day a
 
 ## Using GoldL.it
 
+Settings opens on the **General** page. Under **Options**, choose:
+- **Simple** (the default for new installs): your schedule and colors, brightness, shortcuts, which monitors change color, and one switch that turns color off for full-screen games and color-accurate apps.
+- **Advanced** (where existing installs start): everything below, including color profiles, per-monitor correction, app groups, movie mode, Windows dark mode and per-monitor shortcuts.
+
+GoldL.it remembers your choice. Settings you made in Advanced keep working in Simple, even when they're hidden.
+
 ### Tray menu
 - Current status (color, phase, dimming)
 - **Off for 1 hour**, **Off until sunrise**, or off until you turn it back on
@@ -68,7 +74,7 @@ Choose how GoldL.it knows when it's day:
 Sunrise and sunset are calculated on your PC every day. Shift them by up to 3 hours, choose how long each change takes (instant to 3 hours), and add an optional **bedtime** color, even after midnight.
 
 ### Color Profiles
-- Daytime, night and bedtime temperatures from 1000K to 6500K, with presets (Daylight, Fluorescent, Movie, Halogen, Incandescent, Candle, Ember...). Sliders preview live.
+- Daytime, night and bedtime temperatures from 1000K to 6500K (new installs start at 6500K, 5100K and 4700K, and **Reset colors to defaults** goes back to them), with presets (Daylight, Fluorescent, Movie, Halogen, Incandescent, Candle, Ember...). Sliders preview live.
 - The **Default** profile is used by every monitor. Add as many of your own as you like, then assign them in **Monitors**.
 - **Movie mode** settings: its color (4100K), how long it lasts, and whether it turns dimming off.
 
@@ -77,7 +83,7 @@ Sunrise and sunset are calculated on your PC every day. Shift them by up to 3 ho
 - Optional automatic extra dimming at night, which fades in with the color change.
 
 ### Monitors
-For each monitor you can:
+In Simple, each monitor has one checkbox: change color on it or not. In Advanced, for each monitor you can:
 - pick a color profile,
 - add extra dimming,
 - set a warmth offset and red, green and blue levels to match panels,
@@ -95,7 +101,7 @@ Every action can have two shortcuts. A shortcut can be a key combination, a modi
 | Turn GoldL.it off / on | Ctrl + Alt + End |
 | Movie mode on / off | (choose your own) |
 
-**Per-monitor shortcuts** are hidden by default. Turn them on in Settings > Shortcuts to dim, brighten, warm or cool one monitor on its own.
+**Per-monitor shortcuts** (Advanced) are off by default. Turn them on in Settings > Shortcuts to dim, brighten, warm or cool one monitor on its own.
 
 > Some Intel graphics drivers use Ctrl + Alt + arrows to rotate the screen. Turn that off in the driver, or pick other keys.
 
@@ -104,7 +110,9 @@ Rules for what happens while an app is in front:
 - **Color**: follow the schedule, normal color, or a fixed color.
 - **Dimming**: keep it, remove it, or set a fixed level.
 
-A group matches by program name, by launcher (everything Steam starts, for example) or by install folder. It can apply always, or only while the app is full screen or maximized. Rules work **per monitor**: a maximized Photoshop keeps its monitor accurate while your other monitor stays warm. Fades take 6 seconds by default (adjustable).
+In Simple, one switch (on by default) turns color off for full-screen games and color-accurate apps. Turn it off to keep GoldL.it on for everything. Advanced shows the full set of app groups.
+
+A group matches by program name, by launcher (everything Steam starts, for example) or by install folder. Each group has three checkboxes: **Active**, **Enable for app focus** (whenever the app is in front, any size) and **Enable for app full screen / maximized**. Rules work **per monitor**: a maximized Photoshop keeps its monitor accurate while your other monitor stays warm. Fades take 6 seconds by default (adjustable).
 
 Built-in groups:
 - **Keep on**: empty to start. Add any game or app that should keep your schedule's colors; it's checked before the others.
@@ -115,14 +123,14 @@ Built-in groups:
 ### Windows dark mode
 In Settings > Schedule, switch apps, Windows itself, or both to dark mode from sunset to sunrise, from bedtime, or between two times. GoldL.it only switches at the start and end, so a change you make by hand is kept until the next switch.
 
-### Smart lights (Philips Hue)
-In Settings > Smart lights, click **Find bridge**, press the button on your Hue Bridge, click **Pair**, and tick the rooms or zones to follow. Lights that are on take the screen's color (Hue goes down to 2000K) and can dim with the screen. GoldL.it never switches a light on. Everything stays on your home network.
+### Smart Lights (Philips Hue, experimental)
+In Settings > Smart Lights, click **Find bridge**, press the button on your Hue Bridge, click **Pair**, and tick the rooms or zones to follow. Lights that are on take the screen's color (Hue goes down to 2000K) and can dim with the screen. GoldL.it never switches a light on. Everything stays on your home network.
 
-### AI connector (Claude and ChatGPT)
-GoldL.it includes an MCP server, so AI assistants can read and change your screen settings. Ask things like *"make my screen warmer for the next hour"*, *"dim to 40%"*, *"movie mode"*, *"move bedtime to 11:30"* or *"turn color off for Steam games"*. GoldL.it has to be running (the sun is in the tray) for the assistant to reach it.
+### AI Control (Claude and ChatGPT, experimental)
+GoldL.it includes an MCP server, so AI assistants can read and change your screen settings. Ask things like *"make my screen warmer for the next hour"*, *"dim to 40%"*, *"movie mode"*, *"move bedtime to 11:30"* or *"turn color off for Steam games"*. GoldL.it has to be running (the sun is in the tray) for the assistant to reach it. **Let AI assistants control GoldL.it** at the top of the AI Control page is the on/off switch for all of it. When it's on, tick the assistants you use (Claude Desktop, Claude Code, ChatGPT) to show their setup steps.
 
 #### Claude Desktop
-1. In GoldL.it, open **Settings > AI connector** and click **Add to Claude Desktop**. This works for both the regular and the Microsoft Store version of Claude.
+1. In GoldL.it, open **Settings > AI Control**, make sure **Let AI assistants control GoldL.it** is on, tick **Claude Desktop**, and click **Add to Claude Desktop**. This works for both the regular and the Microsoft Store version of Claude.
 2. Quit Claude completely (right-click its tray icon > Quit), then open it again.
 3. GoldL.it appears under Claude's **Settings > Developer** and in the chat's tools menu.
 
@@ -140,7 +148,7 @@ To add it by hand, click **Copy setup** (or copy the JSON below), then in Claude
 ```
 
 #### Claude Code
-**Copy Claude Code command** on the AI connector page copies this command:
+Tick **Claude Code** on the AI Control page, then **Copy Claude Code command** copies this command:
 
 ```powershell
 claude mcp add --scope user goldlit -- "C:\Program Files\GoldL.it\goldlit.exe" --mcp
@@ -148,7 +156,7 @@ claude mcp add --scope user goldlit -- "C:\Program Files\GoldL.it\goldlit.exe" -
 
 #### ChatGPT
 This needs a paid plan with Developer mode turned on.
-1. In **Settings > AI connector**, turn on **Let ChatGPT control GoldL.it**. GoldL.it starts a free Cloudflare tunnel and shows a private link.
+1. In **Settings > AI Control**, tick **ChatGPT**, then turn on **Let ChatGPT control GoldL.it**. GoldL.it starts a free Cloudflare tunnel and shows a private link.
 2. In ChatGPT, go to **Settings > Apps & Connectors > Create** and paste the link.
 
 Anyone who has the link can control your screen colors, so keep it private. **New secret link** revokes the old one. The link only works while your PC is on and GoldL.it is running.
@@ -172,7 +180,7 @@ An assistant can't change saved settings while the Settings window is open, so y
 
 #### If it doesn't connect
 - Make sure GoldL.it is running, then restart Claude completely.
-- **Test the connector** on the AI connector page starts the connector the way Claude does and shows whether it answers.
+- **Test the connector** on the AI Control page starts the connector the way Claude does and shows whether it answers.
 - Claude's log for the connector is `mcp-server-goldlit.log` in Claude's `logs` folder (next to `claude_desktop_config.json`).
 
 ### Updates and backups
