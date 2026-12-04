@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner.png" alt="DimSun - Golden Hour on your Schedule" width="820">
+  <img src="banner.png" alt="DimSun" width="820">
 </p>
 
 <p align="center">
@@ -82,7 +82,8 @@ Sunrise and sunset are calculated on your PC every day. Shift them by up to 3 ho
 
 ### Brightness
 - Dim from 0 to 95%, with a step size (5% by default) and a maximum, so the screen never goes fully black.
-- Optional automatic extra dimming at night, which fades in with the color change.
+- Optional **Auto dim** at night, which fades in with the color change. Darker and Brighter add to it, and the on-screen message counts it: with Auto dim at 20%, one step darker shows 75% brightness. Auto dim and your own dimming together never go past your maximum. **Full brightness** keeps Auto dim, and the message says so.
+- Hover over the tray icon to see the color, the dim level (and how much of it is Auto dim) and any monitors with color off, one per line.
 
 ### Monitors
 In Simple, each monitor has one checkbox: change color on it or not. In Advanced, for each monitor you can:
@@ -227,4 +228,4 @@ Go to Windows **Settings > Apps > Installed apps > DimSun > Uninstall**. Your sc
 
 ---
 
-<p align="center">DimSun · Golden Hour on your Schedule · Vibe coded by WarTowels</p>
+<p align="center">DimSun · Vibe coded by WarTowels</p>
