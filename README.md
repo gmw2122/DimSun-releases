@@ -28,7 +28,7 @@ lights can follow along, Windows dark mode can switch at sunset, and you can con
 - 🖥️ **Per monitor.** Color profiles, calibration and extra dimming for each display, so two different monitors can look the same.
 - 🌙 **Dims below zero.** A click-through dark layer takes the screen darker than the monitor can go, and stays out of screenshots.
 - 🎨 **Knows your apps.** It turns color off for about 100 design, photo, video and CAD apps, and for games from Steam, EA, Ubisoft, Epic, Rockstar, Battle.net, GOG, Xbox and more. Each rule applies only to the monitor that app is on.
-- 🎬 **Movie mode.** One tap holds a natural 4100K for 2.5 hours, with no dimming.
+- 🎬 **Movie mode.** One tap holds a natural 4100K for 2.5 hours, with no dimming, and sets your Hue or Govee lights to 5000K at 20%.
 - ⌨️ **Shortcuts everywhere.** Keys, scroll wheel, wheel tilt and mouse side buttons (Logitech Options and G Hub buttons work too).
 - 💡 **Philips Hue or Govee.** Your lights warm up with your screen.
 - 🌗 **Windows dark mode.** Switches at sunset, at bedtime or at set times.
@@ -78,7 +78,7 @@ Sunrise and sunset are calculated on your PC every day. Shift them by up to 3 ho
 ### Color Profiles
 - Daytime, night and bedtime temperatures from 1000K to 6500K (new installs start at a gentle 6500K, 6000K and 5700K, and **Reset colors to defaults** goes back to them), with presets (Daylight, Fluorescent, Movie, Halogen, Incandescent, Candle, Ember...). Sliders preview live.
 - The **Default** profile is used by every monitor. Add as many of your own as you like, then assign them in **Monitors**.
-- **Movie mode** settings: its color (4100K), how long it lasts, and whether it turns dimming off.
+- **Movie mode** settings: its color (4100K), how long it lasts, whether it turns dimming off, and the color and brightness it sets your smart lights to (5000K at 20%; their brightness goes back when it ends).
 
 ### Brightness
 - Dim from 0 to 95%, with a step size (5% by default) and a **minimum brightness** (20% by default), so the screen never goes fully black.
