@@ -4,7 +4,7 @@
 
 <p align="center">
   <b>Warm, dim, eye-friendly screen colors for Windows 10 and 11, on a schedule that follows the sun.</b><br>
-  Vibe coded by WarTowels.
+  Claude coded orchestration by WarTowels.
 </p>
 
 <p align="center">
@@ -73,7 +73,7 @@ Choose how DimSun knows when it's day:
 - **Coordinates**: works anywhere
 - **Set times myself**: no location needed
 
-Sunrise and sunset are calculated on your PC every day. Shift them by up to 3 hours, choose how long each change takes (instant to 3 hours), and add an optional **bedtime** color, even after midnight.
+Sunrise and sunset are calculated on your PC every day. Shift them by up to 3 hours, choose how long each change takes (instant to 3 hours), and add an optional **bedtime** color, even after midnight. Bedtime is set on the Schedule page; in Advanced, you can give each night of the week its own bedtime.
 
 ### Color Profiles
 - Daytime, night and bedtime temperatures from 1000K to 6500K (new installs start at a gentle 6500K, 6000K and 5700K, and **Reset colors to defaults** goes back to them), with presets (Daylight, Fluorescent, Movie, Halogen, Incandescent, Candle, Ember...). Sliders preview live.
@@ -81,8 +81,8 @@ Sunrise and sunset are calculated on your PC every day. Shift them by up to 3 ho
 - **Movie mode** settings: its color (4100K), how long it lasts, and whether it turns dimming off.
 
 ### Brightness
-- Dim from 0 to 95%, with a step size (5% by default) and a maximum, so the screen never goes fully black.
-- Optional **Auto dim** at night, which fades in with the color change. Darker and Brighter add to it, and the on-screen message counts it: with Auto dim at 20%, one step darker shows 75% brightness. Auto dim and your own dimming together never go past your maximum. **Full brightness** keeps Auto dim, and the message says so.
+- Dim from 0 to 95%, with a step size (5% by default) and a **minimum brightness** (20% by default), so the screen never goes fully black.
+- Optional **Auto dim** at night, which fades in with the color change. Darker and Brighter add to it, and the on-screen message counts it: with Auto dim at 20%, one step darker shows *Brightness 75% · Auto dim 20% + 5% · Min: 20%*. "Min" is your minimum brightness, and Auto dim plus your own dimming never goes below it. **Full brightness** keeps Auto dim.
 - Hover over the tray icon to see the color, the dim level (and how much of it is Auto dim) and any monitors with color off, one per line.
 
 ### Monitors
@@ -228,4 +228,4 @@ Go to Windows **Settings > Apps > Installed apps > DimSun > Uninstall**. Your sc
 
 ---
 
-<p align="center">DimSun · Vibe coded by WarTowels</p>
+<p align="center">DimSun · Claude coded orchestration by WarTowels</p>
