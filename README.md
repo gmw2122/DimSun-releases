@@ -140,7 +140,7 @@ DimSun includes an MCP server, so AI assistants can read and change your screen 
 2. Quit Claude completely (right-click its tray icon > Quit), then open it again.
 3. DimSun appears under Claude's **Settings > Developer** and in the chat's tools menu.
 
-To add it by hand, click **Copy setup** (or copy the JSON below), then in Claude open **Settings > Developer > Edit Config** and paste it into `claude_desktop_config.json` (usually `%APPDATA%\Claude\`; change the path if you installed DimSun somewhere else):
+To add it by hand, click **Copy setup** (or copy the JSON below), then in Claude open **Settings > Developer > Edit Config** and paste it into `claude_desktop_config.json` (usually `%APPDATA%\Claude\`, or `%LOCALAPPDATA%\Claude-Data\claude_...\` for the Microsoft Store version; change the path if you installed DimSun somewhere else):
 
 ```json
 {
