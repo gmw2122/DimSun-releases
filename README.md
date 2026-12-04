@@ -215,7 +215,6 @@ DimSun has no account and no tracking. It only goes online when:
 | File | What it is |
 | --- | --- |
 | `dimsun-setup-<version>.exe` | The installer. Most people want this one. |
-| `goldlit-setup-<version>.exe` | The same installer under the old GoldL.it file name, so GoldL.it installs can update to DimSun. |
 | `dimsun-signing.cer` | The test signing certificate, for IT or testers who want Windows to trust the build. |
 
 ## Requirements
