@@ -32,7 +32,7 @@ lights can follow along, Windows dark mode can switch at sunset, and you can con
 - ⌨️ **Shortcuts everywhere.** Keys, scroll wheel, wheel tilt and mouse side buttons (Logitech Options and G Hub buttons work too).
 - 💡 **Philips Hue or Govee.** Your lights warm up with your screen.
 - 🌗 **Windows dark mode.** Switches at sunset, at bedtime or at set times.
-- 🌙 **Settings window follows your day.** The background behind the cards fades from cream to peach during the evening transition, at the same pace as your screen. Night mode (navy with white text) is an option: click the sun in the settings window to switch it on or off. Every look keeps WCAG AA contrast.
+- 🌙 **App color scheme: Light, Dark or Auto.** Light is cream, and the background behind the cards warms to peach during the evening transition. Dark is navy with white text. Auto is light by day and dark through the night and bedtime. Click the sun in the settings window to switch between light and dark. Every look keeps WCAG AA contrast.
 - 🤖 **AI control.** "Make my screen warmer for an hour" from Claude Desktop, Claude Code or ChatGPT ([setup](#ai-control-claude-and-chatgpt-experimental)).
 - 🔄 **Updates itself**, and keeps your settings, with export and import for backups.
 
