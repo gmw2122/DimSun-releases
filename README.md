@@ -32,6 +32,7 @@ lights can follow along, Windows dark mode can switch at sunset, and you can con
 - ⌨️ **Shortcuts everywhere.** Keys, scroll wheel, wheel tilt and mouse side buttons (Logitech Options and G Hub buttons work too).
 - 💡 **Philips Hue or Govee.** Your lights warm up with your screen.
 - 🌗 **Windows dark mode.** Switches at sunset, at bedtime or at set times.
+- 🌙 **Settings window follows your day.** Cream during the day, warming to peach as the evening transition starts, then night mode (navy with white text) at night. Every color keeps WCAG AA contrast. You can also keep it always light or always night (General page).
 - 🤖 **AI control.** "Make my screen warmer for an hour" from Claude Desktop, Claude Code or ChatGPT ([setup](#ai-control-claude-and-chatgpt-experimental)).
 - 🔄 **Updates itself**, and keeps your settings, with export and import for backups.
 
@@ -76,14 +77,14 @@ Choose how DimSun knows when it's day:
 Sunrise and sunset are calculated on your PC every day. Shift them by up to 3 hours, choose how long each change takes (instant to 3 hours), and add an optional **bedtime** color, even after midnight. Bedtime is set on the Schedule page; in Advanced, you can give each night of the week its own bedtime.
 
 ### Color Profiles
-- Daytime, night and bedtime temperatures from 1000K to 6500K (new installs start at a gentle 6500K, 6000K and 5700K, and **Reset colors to defaults** goes back to them), with presets (Daylight, Fluorescent, Movie, Halogen, Incandescent, Candle, Ember...). Sliders preview live.
+- Daytime, night and bedtime temperatures from 1000K to 6500K (new installs start at a gentle 6500K, 6000K and 5700K, and **Reset colors to defaults** goes back to them), with presets named for how the screen actually looks (Normal screen, Halogen, Soft white, Movie, Warm white, Golden, Amber, Deep amber, Orange). The numbers and names are approximate, since every screen and bulb shows the same K a little differently. Sliders preview live.
 - The **Default** profile is used by every monitor. Add as many of your own as you like, then assign them in **Monitors**.
 - **Movie mode** settings: its color (4100K), how long it lasts, whether it turns dimming off, and the color and brightness it sets your smart lights to (5000K at 20%; their brightness goes back when it ends).
 
 ### Brightness
 - Dim from 0 to 95%, with a step size (5% by default) and a **minimum brightness** (20% by default), so the screen never goes fully black.
-- Optional **Auto dim** at night, which fades in with the color change. Darker and Brighter add to it, and the on-screen message counts it: with Auto dim at 20%, one step darker shows *Brightness 75% · Auto dim 20% + 5% · Min: 20%*. "Min" is your minimum brightness, and Auto dim plus your own dimming never goes below it. **Full brightness** keeps Auto dim.
-- Hover over the tray icon to see the color, the dim level (and how much of it is Auto dim) and any monitors with color off, one per line.
+- **Dim levels in each color profile**: daytime, night and bedtime each get their own dim next to their color (Color Profiles page), and it fades in with the color change. Darker and Brighter add to it, and the on-screen message counts it: with Night dim at 20%, one step darker shows *Brightness 75% · Night dim 20% + 5% · Min: 20%*. "Min" is your minimum brightness, and the two together never go below it. (This replaces Auto dim; an Auto dim level you had moves to night and bedtime.)
+- Hover over the tray icon to see the color, the dim level (and how much of it comes from the color profile) and any monitors with color off, one per line.
 
 ### Monitors
 In Simple, each monitor has one checkbox: change color on it or not. In Advanced, for each monitor you can:
@@ -115,13 +116,14 @@ Rules for what happens while an app is in front:
 
 In Simple, one switch (on by default) turns color off for full-screen games and color-accurate apps. Turn it off to keep DimSun on for everything. Advanced shows the full set of app groups.
 
-A group matches by program name, by launcher (everything Steam starts, for example) or by install folder. Each group has three checkboxes: **Active**, **Enable for app focus** (whenever the app is in front, any size) and **Enable for app full screen / maximized**. Rules work **per monitor**: a maximized Photoshop keeps its monitor accurate while your other monitor stays warm. Fades take 6 seconds by default (adjustable). **Reset built-in groups** puts the built-in ones back as they came, keeping your own groups and your Keep on exceptions.
+A group matches by program name, by launcher (everything Steam starts, for example) or by install folder. Each group has three switches: **Active**, **Whenever the app is in front** (any window size) and **While the app is full screen or maximized**. Rules work **per monitor**: a maximized Photoshop keeps its monitor accurate while your other monitor stays warm. Fades take 6 seconds by default (adjustable). **Reset built-in groups** puts the built-in ones back as they came, keeping your own groups and your Keep on exceptions.
 
 Built-in groups:
-- **Keep on**: empty to start. Add any game or app that should keep your schedule's colors; it's checked before the others.
-- **Color-accurate apps** (while the app is maximized or full screen): Adobe (Photoshop, Illustrator, InDesign, Lightroom, Premiere, After Effects...), Affinity, GIMP, Krita, Figma, Capture One, DaVinci Resolve, Vegas, Blender, AutoCAD, SolidWorks, Fusion, Revit, Rhino, Maya, 3ds Max, Cinema 4D, Unreal, Unity and more.
-- **Games** (while the game is maximized or full screen): Steam, EA, Ubisoft, Epic, Rockstar, Battle.net, GOG, Xbox / Microsoft Store, Riot, and big studios by install folder.
+- **Color-accurate Apps (DimSun Off)**, first in the list (while the app is maximized or full screen): Adobe (Photoshop, Illustrator, InDesign, Lightroom, Premiere, After Effects...), Affinity, GIMP, Krita, Figma, Capture One, DaVinci Resolve, Vegas, Blender, AutoCAD, SolidWorks, Fusion, Revit, Rhino, Maya, 3ds Max, Cinema 4D, Unreal, Unity and more.
 - A default for any other full-screen app.
+
+### Game Mode (Advanced)
+One setting for all your games, on its own page. By default the monitor a game is on goes back to normal color with no dimming while the game is full screen or maximized. The game groups (Steam, EA, Ubisoft, Epic, Rockstar, Battle.net, GOG, Xbox / Microsoft Store, Riot, and big studios by install folder) all share that one setting. Add games that should keep DimSun's colors to **Keep on (add your exceptions)**, or turn a store's group off or remove it.
 
 ### Windows dark mode
 In Settings > Schedule, switch apps, Windows itself, or both to dark mode from sunset to sunrise, from bedtime, or between two times. DimSun only switches at the start and end, so a change you make by hand is kept until the next switch.
@@ -130,7 +132,7 @@ In Settings > Schedule, switch apps, Windows itself, or both to dark mode from s
 In Settings > Smart Lights, choose **Philips Hue** or **Govee**. Lights that are on take the screen's color and can dim with the screen. DimSun never switches a light on.
 
 - **Philips Hue**: click **Find bridge**, press the button on your Hue Bridge, click **Pair**, and tick the rooms or zones to follow. Hue goes down to 2000K, and everything stays on your home network.
-- **Govee**: get a free API key in the Govee Home app (Profile > Settings > Apply for API Key; Govee emails it to you), paste it, click **Find my lights**, and tick the lights to follow. This goes through Govee's cloud, which limits how often apps can send changes, so the lights follow in 100K steps, at most every 30 seconds. The key isn't included when you export settings.
+- **Govee**: get a free API key in the Govee Home app (Profile > Settings > Apply for API Key; Govee emails it to you), paste it, click **Find my lights**, and tick the lights to follow. This goes through Govee's cloud, which limits how often apps can send changes, so the lights follow in 100K steps, at most every 30 seconds. Govee whites look much cooler than a screen at the same number, so DimSun sends them 1500K less by default (6500K on the screen becomes 5000K on the lights); change it with **Shift lights' color by**. The key isn't included when you export settings.
 
 ### AI Control (Claude and ChatGPT, experimental)
 DimSun includes an MCP server, so AI assistants can read and change your screen settings. Ask things like *"make my screen warmer for the next hour"*, *"dim to 40%"*, *"movie mode"*, *"move bedtime to 11:30"* or *"turn color off for Steam games"*. DimSun has to be running (the sun is in the tray) for the assistant to reach it. **Let AI assistants control DimSun** at the top of the AI Control page is the on/off switch for all of it. When it's on, tick the assistants you use (Claude Desktop, Claude Code, ChatGPT) to show their setup steps.
