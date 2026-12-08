@@ -47,6 +47,10 @@ lights can follow along, Windows dark mode can switch at sunset, and you can con
    - **allow very warm colors** (recommended). Windows normally blocks colors below about 3400K, and this lifts the limit the same way f.lux does. A restart may be needed.
 5. A short setup runs the first time and asks when your day starts, which colors you like, and how you want to dim. After that, DimSun lives in the tray (the sun icon). Left-click it for Settings, right-click it for the menu.
 
+## Support DimSun
+
+DimSun is free. If it helps your eyes or your sleep, you can chip in on Venmo: **[@DimSunApp](https://venmo.com/u/DimSunApp)**. You can also click **Donate with Venmo** under **Settings > General > Support DimSun**. DimSun works the same either way.
+
 ## Updating
 
 You don't need to come back here. DimSun checks for new versions twice a day and shows a notification when one is ready. Click it, or use **Settings > General > Check now**, and DimSun downloads the update, checks its signature, closes, updates and starts again. Your settings are kept.
@@ -129,13 +133,13 @@ One setting for all your games, on its own page. By default the monitor a game i
 In Settings > Schedule, switch apps, Windows itself, or both to dark mode from sunset to sunrise, from bedtime, or between two times. DimSun only switches at the start and end, so a change you make by hand is kept until the next switch.
 
 ### Smart Lights (Philips Hue or Govee, experimental)
-In Settings > Smart Lights, choose **Philips Hue** or **Govee**. Lights that are on take the screen's color and can dim with the screen. DimSun never switches a light on.
+In Settings > Smart Lights (Advanced mode), choose **Philips Hue** or **Govee**. Lights that are on take the screen's color and can dim with the screen. DimSun never switches a light on.
 
 - **Philips Hue**: click **Find bridge**, press the button on your Hue Bridge, click **Pair**, and tick the rooms or zones to follow. Hue goes down to 2000K, and everything stays on your home network.
 - **Govee**: get a free API key in the Govee Home app (Profile > Settings > Apply for API Key; Govee emails it to you), paste it, click **Find my lights**, and tick the lights to follow. This goes through Govee's cloud, which limits how often apps can send changes, so the lights follow in 100K steps, at most every 30 seconds. Govee whites look much cooler than a screen at the same number, so DimSun sends them 1500K less by default (6500K on the screen becomes 5000K on the lights); change it with **Shift lights' color by**. The key isn't included when you export settings.
 
 ### AI Control (Claude and ChatGPT, experimental)
-DimSun includes an MCP server, so AI assistants can read and change your screen settings. Ask things like *"make my screen warmer for the next hour"*, *"dim to 40%"*, *"movie mode"*, *"move bedtime to 11:30"* or *"turn color off for Steam games"*. DimSun has to be running (the sun is in the tray) for the assistant to reach it. **Let AI assistants control DimSun** at the top of the AI Control page is the on/off switch for all of it. When it's on, tick the assistants you use (Claude Desktop, Claude Code, ChatGPT) to show their setup steps.
+DimSun includes an MCP server, so AI assistants can read and change your screen settings. Ask things like *"make my screen warmer for the next hour"*, *"dim to 40%"*, *"movie mode"*, *"move bedtime to 11:30"* or *"turn color off for Steam games"*. DimSun has to be running (the sun is in the tray) for the assistant to reach it. The AI Control page is in Advanced mode. **Let AI assistants control DimSun** at the top of it is the on/off switch for all of it. When it's on, tick the assistants you use (Claude Desktop, Claude Code, ChatGPT) to show their setup steps.
 
 #### Claude Desktop
 1. In DimSun, open **Settings > AI Control**, make sure **Let AI assistants control DimSun** is on, tick **Claude Desktop**, and click **Add to Claude Desktop**. This works for both the regular and the Microsoft Store version of Claude.
